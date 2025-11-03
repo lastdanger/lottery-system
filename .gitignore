@@ -49,3 +49,10 @@ coverage/
 # Temporary files
 *.tmp
 .cache/
+
+# Claude Code
+.claude/
+
+# Development docs (keep in repo if needed)
+# specs/
+# docs/
