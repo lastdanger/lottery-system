@@ -1,50 +1,125 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+同步影响报告
+==================
+版本变更: [初始] → 1.0.0
+修改的原则: N/A (初始宪法)
+新增章节:
+  - 核心原则 (5个原则: 清晰写作、上下文优先输出、简洁优先UX、隐私与合规、结构化文档)
+  - 质量标准
+  - 开发工作流
+  - 治理规则
+删除章节: N/A
+需要更新的模板:
+  ✅ .specify/templates/spec-template.md (已更新 - 添加中文上下文摘要部分)
+  ✅ .specify/templates/plan-template.md (已更新 - 添加详细的中文宪法检查清单)
+  ✅ .specify/templates/tasks-template.md (已对齐 - 按用户故事组织)
+后续待办: 无
+-->
 
-## Core Principles
+# 抽奖系统宪法
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+## 核心原则
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### 一、清晰写作 (不可协商)
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+所有文档必须面向"新入职的前端/后端/QA/设计同学"。
+每段文字必须少于5行。
+专业词汇首次出现时必须给出白话解释。
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+**理由**: 新同学需要快速理解功能。
+清晰写作缩短入职时间,防止理解偏差。
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### 二、上下文优先输出 (不可协商)
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+每个spec.md文件必须以"上下文摘要"开头。
+需求不确定时,必须输出"澄清清单"。
+所有表格必须使用Markdown格式。
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+**理由**: 上下文帮助读者先理解"为什么",再看"是什么"。
+缺少上下文导致实现错误和返工。
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+### 三、简洁优先UX (不可协商)
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+所有用户流程必须尽可能短,减少用户操作步骤。
+功能必须降低用户操作成本,而非增加。
 
-## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+**理由**: 用户会放弃复杂流程。
+每多一步操作,完成率和满意度都会下降。
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+### 四、隐私与合规 (不可协商)
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+所有功能必须符合当地法律法规。
+用户隐私和安全必须优先于便利性。
+此原则绝不能协商或妥协。
+
+**理由**: 违法带来法律责任,伤害用户。
+隐私泄露破坏信任,损害声誉。
+
+### 五、结构化文档
+
+每个需求点必须包含三要素:
+- 是什么: 清晰描述需求内容
+- 为什么: 业务价值或用户价值说明
+- 怎么验收: 验收标准或测试方法
+
+**理由**: 没有"为什么"的需求导致错误方案。
+没有验收标准的需求产生歧义和纠纷。
+
+## 质量标准
+
+### 禁止空话
+
+删除"全面提升"、"显著增强"等无证据描述。
+替换为具体的、可衡量的陈述。
+
+**示例**:
+- ❌ "显著提升性能"
+- ✅ "页面加载时间从3秒降至1秒以内"
+
+### 要求证据
+
+所有声明必须有数据、用户研究或具体场景支撑。
+主观意见必须标注,并与需求分开。
+
+## 开发工作流
+
+### 文档顺序
+
+1. 编写spec.md,顶部包含上下文摘要
+2. 生成plan.md,包含宪法合规检查
+3. 创建tasks.md,按用户故事组织
+4. 按用户故事优先级实施 (P1, P2, P3...)
+
+### 评审要求
+
+所有PR必须验证:
+- ✅ 用户流程最简化(无多余步骤)
+- ✅ 隐私和合规要求满足
+- ✅ 文档遵循清晰规则(短句、白话)
+- ✅ 需求包含是什么/为什么/怎么验收
+
+### 独立测试
+
+每个用户故事必须可独立测试。
+测试必须验证故事本身能独立交付价值。
+
+## 治理规则
+
+本宪法优先级高于所有其他开发实践。
+
+修订要求:
+1. 记录修改提案和理由
+2. 评审对现有原则的影响
+3. 更新受影响的模板和规范
+4. 按语义化版本规则升级版本号
+
+违反宪法必须在复杂度追踪表中说明理由。
+无理由的违反阻止实施。
+
+所有团队成员必须在以下环节验证宪法合规:
+- 功能规范评审
+- 实施计划
+- 代码评审
+- 测试验证
+
+**版本**: 1.0.0 | **批准日期**: 2025-10-31 | **最后修订**: 2025-10-31

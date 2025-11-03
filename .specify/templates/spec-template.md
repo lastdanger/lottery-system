@@ -1,9 +1,26 @@
 # Feature Specification: [FEATURE NAME]
 
-**Feature Branch**: `[###-feature-name]`  
-**Created**: [DATE]  
-**Status**: Draft  
+**Feature Branch**: `[###-feature-name]`
+**Created**: [DATE]
+**Status**: Draft
 **Input**: User description: "$ARGUMENTS"
+
+## 上下文摘要 *(必填)*
+
+<!--
+  宪法要求: 此部分必须放在最前面。
+
+  用2-4个短段落回答以下问题(每段最多5行):
+  1. 解决什么问题? (用户痛点或业务需求)
+  2. 影响谁? (目标用户、利益相关方)
+  3. 期望结果是什么? (成功的标准...)
+  4. 有什么约束? (技术、法律、时间限制)
+
+  使用白话 - 假设读者是新入职同学。
+  专业词汇首次出现时给出解释。
+-->
+
+[编写2-4段文字,提供此功能的上下文背景]
 
 ## User Scenarios & Testing *(mandatory)*
 

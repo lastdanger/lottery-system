@@ -27,11 +27,19 @@
 **Constraints**: [domain-specific, e.g., <200ms p95, <100MB memory, offline-capable or NEEDS CLARIFICATION]  
 **Scale/Scope**: [domain-specific, e.g., 10k users, 1M LOC, 50 screens or NEEDS CLARIFICATION]
 
-## Constitution Check
+## 宪法检查
 
-*GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
+*门禁: 必须在Phase 0研究前通过。Phase 1设计后重新检查。*
 
-[Gates determined based on constitution file]
+验证 `.specify/memory/constitution.md` 合规性:
+
+- [ ] **清晰写作**: 文档使用短句(<5行/段)、白话、定义专业词汇
+- [ ] **上下文优先**: spec.md顶部包含上下文摘要
+- [ ] **简洁优先UX**: 用户流程步骤最少,无多余复杂度
+- [ ] **隐私与合规**: 功能符合当地法律,优先保护用户隐私/安全
+- [ ] **结构化文档**: 每个需求包含是什么/为什么/怎么验收
+
+**需要说明的违反项**: [列出任何宪法违反项,并在复杂度追踪表中说明理由]
 
 ## Project Structure
 
